@@ -9,6 +9,11 @@
 # Install once:  git config core.hooksPath .githooks
 set -euo pipefail
 
+# Secret scan first (linux-setup/scripts/install-gitleaks). This repo's own hooks folder
+# replaces the global hooks, so the shared scan is called here. SKIP_GITLEAKS=1 skips it.
+scan="$HOME/.config/git/hooks/gitleaks-staged"
+if [ -x "$scan" ]; then "$scan" || exit 1; fi
+
 staged=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.pdf$' || true)
 [ -z "$staged" ] && exit 0
 
