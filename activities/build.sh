@@ -288,12 +288,16 @@ capture \
   --title    "Why are soup cans that shape?" \
   --subtitle "Welcome! Today you will design a can that holds a fixed amount using as little metal as possible, and then work out why real cans are not that shape. $TAIL"
 
+# Sources (Todd, 20 Dec 2026): each activity taken from someone else's material names it in
+# --footer, shown at the foot of the page. 17-22 come from Zheng's Engineering Calculus I sheet
+# (WeChat, 20 Oct 2026); 23-24 from the AP Calculus CED that Mr. Phelps sent on 31 Oct 2026.
 # The Fundamental Theorem and improper integrals: six engineering activities
 # added 30 Oct 2026 from the Engineering Calculus I sheet. Each survey's topic
 # question names that activity's own topic.
 
 capture \
   --prompt activities/prompts/17-ev-energy.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-17-ev.html \
   --survey "$(learn_survey ev "This assignment helped me understand how a total, like the energy in a battery, is built up from a rate (the Fundamental Theorem of Calculus).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -305,6 +309,7 @@ capture \
 
 capture \
   --prompt activities/prompts/18-fan-cooling.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-18-fan.html \
   --survey "$(learn_survey fan "This assignment helped me understand how a rate adds up to a total, and how to keep that total under a limit (the Fundamental Theorem of Calculus).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -316,6 +321,7 @@ capture \
 
 capture \
   --prompt activities/prompts/19-robot-motion.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-19-robot.html \
   --survey "$(learn_survey robot "This assignment helped me understand how velocity determines distance travelled (the Fundamental Theorem of Calculus), and why equal distances can mean very different motion.")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -327,6 +333,7 @@ capture \
 
 capture \
   --prompt activities/prompts/20-battery-charging.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-20-battery.html \
   --survey "$(learn_survey battery "This assignment helped me understand how something can go on forever and still add up to a finite total (improper integrals).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -338,6 +345,7 @@ capture \
 
 capture \
   --prompt activities/prompts/21-deep-space.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-21-space.html \
   --survey "$(learn_survey space "This assignment helped me understand when a total collected over an endless journey stays finite (improper integrals).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -349,6 +357,7 @@ capture \
 
 capture \
   --prompt activities/prompts/22-failure-risk.txt \
+  --footer "Adapted from classroom materials by Zheng Yang (Engineering Calculus I, 2026)." \
   --out activities/activity-22-risk.html \
   --survey "$(learn_survey risk "This assignment helped me understand how a rare but severe outcome can make an average loss infinite (improper integrals).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -364,6 +373,7 @@ capture \
 
 capture \
   --prompt activities/prompts/23-euler-coffee.txt \
+  --footer "Based on College Board's AP Calculus AB and BC Course and Exam Description (effective fall 2020), Unit 7, topic 7.5. The coffee setting is ours." \
   --out activities/activity-23-coffee.html \
   --survey "$(learn_survey coffee "This assignment helped me understand how to estimate a solution to a differential equation one step at a time (Euler's method).")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
@@ -375,6 +385,7 @@ capture \
 
 capture \
   --prompt activities/prompts/24-logistic-virus.txt \
+  --footer "Based on College Board's AP Calculus AB and BC Course and Exam Description (effective fall 2020), Unit 7: its computer-virus question and topic 7.9." \
   --out activities/activity-24-virus.html \
   --survey "$(learn_survey virus "This assignment helped me understand what a logistic differential equation says about growth, its limit and when it is fastest, without solving it.")" \
   $CODES --class-ai "$CLASS_AI" $OWN --home-url index.html --voice \
